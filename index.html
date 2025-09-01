@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vidéo marrante 😂</title>
+  
+  <meta property="og:title" content="VALORANT Clutch 1v4 PRO Jett VCT LOCK//IN">
+  <meta property="og:description" content="Ce clip est incroyable, il faut absolument que tu voies ça !">
+  <meta property="og:image" content="https://i.imgur.com/u7qH6tQ.jpeg">
+  
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: sans-serif;
+    }
+    .scary {
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      display: block;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="margin-top:40vh;">Clique pour voir la vidéo 🎥</h1>
+  <button onclick="screamer()" style="padding:20px; font-size:20px;">▶ Lancer</button>
+
+  <script>
+    function screamer() {
+      // Son d'horreur
+      let audio = new Audio("https://www.myinstants.com/media/sounds/funtime-josh-screamer.mp3");
+      audio.play();
+
+      // Image flippante
+      document.body.innerHTML = `
+        <img src="https://wallpaperbat.com/img/292815-horror-wallpaper-top-free-horror-background.jpg" class="scary">
+      `;
+    }
+  </script>
+</body>
+</html>
